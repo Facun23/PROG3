@@ -6,6 +6,7 @@ public class Coche {
 String color;
 String Marca;
 int km;
+String nigger;
 
 public static void main(String[] args) {
    Coche coche1 = new Coche();
